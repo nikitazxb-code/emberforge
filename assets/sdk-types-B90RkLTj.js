@@ -1,0 +1,1 @@
+function e(){return globalThis}export{e as t};

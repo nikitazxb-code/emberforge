@@ -1,0 +1,1 @@
+var e=class{flush;data=new Map;chain=Promise.resolve();constructor(e){this.flush=e}preload(e){for(let[t,n]of e)this.data.set(t,n)}get(e){return this.data.get(e)??null}set(e,t){return this.data.set(e,t),this.chain=this.chain.then(()=>this.flush(e,t,this.data)).catch(e=>console.warn(`cloud save failed`,e)),!0}settle(){return this.chain}};export{e as t};

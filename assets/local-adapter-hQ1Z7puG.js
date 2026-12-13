@@ -1,0 +1,1 @@
+import{t as e}from"./base-adapter-DxI60_-z.js";var t=class extends e{id=`local`;async init(){this.language=this.browserLanguage(),this.watchVisibility()}async showRewarded(e){return this.log(`rewarded ${e} (stub) → granted`),!0}};export{t as LocalAdapter};
